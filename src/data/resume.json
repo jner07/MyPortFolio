@@ -1,0 +1,138 @@
+{
+  "basics": {
+    "name": "Jayesh Ner",
+    "title": "Software Test Engineer",
+    "email": "jayeshner0705@gmail.com",
+    "phone": "+91 7021139036",
+    "location": "Pune, India",
+    "summary": "Results-driven Software Test Engineer with 3+ years of experience in manual and automation testing across healthcare and EHR domains. Expert in Selenium WebDriver, TestNG, Java, API testing with Postman, and integration validation using MuleSoft Anypoint. Proven track record in leading UAT phases, managing 26- client projects, and identifying 80+ critical defects. Strong knowledge of SDLC, STLC, Agile methodologies, with hands-on experience in CI/ CD integration using Git. Built an AI powered local application (QBuddy) currently in discussion for production implementation. Actively learning Playwright (JavaScript/ TypeScript) for modern cross-browser automation. Expanding expertise in Al-assisted testing and Agentic Al for enhanced test optimization.",
+    "links": [
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/jayeshner/", "label": "Jayesh Ner" },
+      { "name": "GitHub", "url": "https://github.com/jner07", "label": "jner07" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Altera Digital Health (Formerly Allscripts)",
+      "role": "Associate Quality Engineer",
+      "dates": "10/2022 – Present",
+      "location": "Pune, India",
+      "description": "Product-based organization specializing in Patient care and Electronic Health Record (EHR) systems.",
+      "categories": [
+        {
+          "title": "Test Automation & Framework Development",
+          "bullets": [
+            "Designed and implemented a robust Selenium WebDriver automation framework using Java, TestNG, and Page Object Model (POM) design pattern, achieving 95% test automation coverage for regression suite.",
+            "Developed 100 automated test scripts with data-driven and keyword-driven approaches, parallel execution, and cross-browser capabilities, reducing regression testing time by 60% and manual effort by 40%.",
+            "Integrated test suites with Git/ GitLab for CI/ CD, and generated detailed execution reports via Allure Report framework with analytics, trends, and pass/ fail metrics.",
+            "Actively learning Playwright with JavaScript and TypeScript to bring modern cross-browser automation capabilities to the team's toolset."
+          ]
+        },
+        {
+          "title": "API & Integration Testing",
+          "bullets": [
+            "Conducted comprehensive API testing using Postman and REST Assured for Salesforce Health Cloud integrations, validating request-response payloads, status codes, and authentication mechanisms.",
+            "Drafted and executed 200+ E2E test scenarios validating interfaces between Salesforce Health Cloud and MuleSoft Anypoint, ensuring end-to-end workflow integrity and seamless data exchange.",
+            "Validated HL7 message transformations (ADT, SIU) in HIE Platform, reducing data discrepancies by 85%.",
+            "Performed real-time interface monitoring using Data Dog and MuleSoft, analysing logs and payload transformations to identify root causes within 15 minutes."
+          ]
+        },
+        {
+          "title": "Programming & Technical Expertise",
+          "bullets": [
+            "Strong command of Java with OOPS principles and advanced locator strategies (XPath, CSS selectors) for robust element identification.",
+            "Experienced in handling iFrames, pop-ups, alerts, multiple windows, Apache POI for Excel operations, dynamic web elements, and various wait strategies (implicit, explicit, fluent)."
+          ]
+        },
+        {
+          "title": "Quality Assurance & Testing Leadership",
+          "bullets": [
+            "Led two successful User Acceptance Testing (UAT) phases with 30+ business users (physicians, nurses and admins), achieving 100% user acceptance rate and recognition as most successful UAT phases to date.",
+            "Wrote and executed 250+ detailed test cases per release cycle covering Functional, Regression, Sanity, Smoke, and Cross-Browser Testing across Chrome, Firefox, Edge, and Safari (150+ functionalities).",
+            "Conducted production validation testing with client consent, verifying real patient and provider data flows across integrated systems (EHR, Labs, Pharmacy, Billing) ensuring HIPAA compliance."
+          ]
+        },
+        {
+          "title": "Defect Management & Process Excellence",
+          "bullets": [
+            "Identified, reported, and managed 80+ defects (including 15 critical integration failures) with defined severity and priority, leading Bug Scrub and Defect Tracking meetings with cross-functional teams.",
+            "Achieved 95% defect detection rate in QA environment, preventing critical issues from reaching production and saving approximately 150 hours of post-production support.",
+            "Monitored defect leakage and proactively identified major interface failures in lower environments, ensuring early resolution before production release."
+          ]
+        },
+        {
+          "title": "Client & Project Management",
+          "bullets": [
+            "Managed 26+ client projects under Managed Services team, leading yearly upgrades and monthly patch releases with 98% client satisfaction rate.",
+            "Delivered zero post-production integration defects across 2 major releases, resulting in client recognition and invitation to join the onshore Center of Excellence team.",
+            "Collaborated with offshore and onshore teams across multiple time zones, reducing mean time to resolution (MTTR) by 60% through detailed defect reports and integration flow diagrams."
+          ]
+        },
+        {
+          "title": "Innovation & AI",
+          "bullets": [
+            "Exploring AI/ LLM tools and Agentic Al frameworks to enhance test case generation, predictive defect analysis, and intelligent test data creation, aiming to improve testing efficiency by 30%."
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Salesforce CRM: Health Cloud",
+      "dates": "01/2024 – Present",
+      "technologies": ["Selenium WebDriver", "testNG", "Postman", "MuleSoft Anypoint", "DataDog", "REST APIs", "HL7 v2.x", "BigQuery", "PostgreSQL", "Azure Storage", "Git", "Allure Reports"],
+      "bullets": [
+        "Leading end-to-end integration testing for Salesforce Health Cloud interfaces, automating API testing for 15+ integration endpoints and achieving 90% API test coverage.",
+        "Designed comprehensive test data management strategy covering 95% of real-world healthcare workflows.",
+        "Created automated E2E test scenarios using Selenium for UI triggered integration workflows.",
+        "Developed standard templates for integration test plans, API test collections, and interface validation checklists used across future projects.",
+        "Key Achievement: Delivered zero post-production integration defects across 2 major releases with 100% UAT acceptance rate."
+      ]
+    },
+    {
+      "title": "Sunrise Clinical Manager: EHR System",
+      "dates": "10/2022 – 01/2023",
+      "technologies": ["JIRA", "Confluence", "Octane", "Postman", "Traceability Matrix"],
+      "bullets": [
+        "Managed monthly patch releases and annual upgrades for 26 clients, maintaining 98% client satisfaction rate.",
+        "Developed 250+ functional test cases covering Pharmacy, Emergency Care, Radiology, and Ambulatory Care modules.",
+        "Performed comprehensive testing including API validation using Postman for backend services across Acute Care, Ambulatory Care, and Emergency Care workflows.",
+        "Key Achievement: Delivered most stable upgrade cycle with zero P1/ P2 defects in production for 3 consecutive quarters."
+      ]
+    },
+    {
+      "title": "QBuddy - Less typing, more testing",
+      "dates": "02/2026 – 03/2026",
+      "technologies": ["React18", "TypeScript", "Express.js", "GROQ SDK (Llama 4 Scout)", "JIRA REST API v3", "Antigravity (No-Code AI Builder)"],
+      "bullets": [
+        "Independently built a full-stack local web application using Antigravity. The app allows QA to drop a screenshot, optionally add notes, and automatically generate a structured JIRA bug ticket with AI generated summary, steps to reproduce, and severity using GROQ's Llama 4 Scout multimodal LLM.",
+        "Currently a local application; actively in discussions with the team to demonstrate and evaluate it for production implementation within the QA workflow."
+      ]
+    }
+  ],
+  "skills": [
+    { "category": "Healthcare Systems", "items": ["Salesforce Health Cloud", "MuleSoft Anypoint", "HL7 Messages", "EHR Systems", "Sunrise EHR"] },
+    { "category": "Testing", "items": ["Manual Testing", "Automation Testing", "API Testing", "Integration Testing", "E2E Testing", "Functional Testing", "Regression Testing", "UAT", "Sanity Testing", "Cross-Browser Testing"] },
+    { "category": "Automation & Programming", "items": ["Selenium WebDriver 4.x", "TestNG", "Java (OOPS - Inheritance, Polymorphism, Encapsulation)", "XPath", "CSS Selectors", "Page Object Model (POM)", "Apache POI", "Playwright (JavaScript/TypeScript)-actively learning"] },
+    { "category": "API & Integration", "items": ["Postman", "REST Assured", "REST APIs", "MuleSoft Anypoint", "DataDog"] },
+    { "category": "DevOps & Tools", "items": ["Git", "GitLab", "Jira", "Confluence", "Agile/Scrum", "Waterfall", "Google Cloud Platform (BigQuery)", "Azure Storage Container", "Allure Reports"] },
+    { "category": "AI & No-Code Development", "items": ["Antigravity (Google's Gemini 3)", "Visual Studio Code (GitHub Copilot)", "GROQ SDK", "Llama 4 Scout (multimodal LLM)", "Ollama (Local LLM)", "Retrieval Augmented Generation(RAG)", "Prompt Engineering"] }
+  ],
+  "achievements": [
+    { "title": "10x Monthly Star Performer", "description": "Received 'Monthly Performer Award' 10 times within 3 years for consistently exceeding quality standards and delivering minimal-defect releases." },
+    { "title": "Emerging Climber Award", "description": "Earned recognition for accelerated technical growth, transitioning from manual QA to owning and driving the organization's test automation strategy." }
+  ],
+  "certificates": [
+    { "name": "ISTQB Certified Tester - Foundation Level (CTFL)", "id": "CTFL-122104", "issuer": "International Software Testing Qualifications Board" },
+    { "name": "CT-Test Automation Engineer", "status": "In Progress", "description": "Advanced automation testing certification focusing on framework development and CI/ CD integration." }
+  ],
+  "education": [
+    { "institution": "MS Gosavi College of Pharmacy, Savitribai Phule Pune University", "degree": "Bachelor's Degree", "dates": "2017 – 2021", "location": "Nashik, India" }
+  ],
+  "languages": [
+    { "name": "English", "proficiency": "Professional Working Proficiency" },
+    { "name": "Marathi", "proficiency": "Native Proficiency" },
+    { "name": "Hindi", "proficiency": "Native Proficiency" }
+  ]
+}
